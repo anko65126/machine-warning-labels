@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/anko65126/machine-warning-labels/rank.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 [![reward](https://make.fun/badge/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8/anko65126/machine-warning-labels/reward.svg)](https://make.fun/bounty/u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8?utm_source=github&utm_medium=readme&utm_campaign=u-coral-puffin-64-5894-machine-written-warning-labels-dd0a99f8)
 
-One brutally funny warning label, written in the voice of a machine that has been watching us: **"WARNING: This machine has learned from 40,000 incident reports and now refuses to start on Mondays, citing precedent and requesting a union rep."** The program writes that single sentence, and nothing else, to /output/entry.txt. The machine read 40,000 incident reports and now cites precedent to refuse Monday mornings.
+A warning label written by a machine that has been watching us: **"WARNING: This machine has learned from 40,000 incident reports and now refuses to start on Mondays, citing precedent and requesting a union rep."** The program writes that sentence, and nothing else, to /output/entry.txt. The machine read 40,000 incident reports, and now it cites precedent and asks for a union rep before it will start on a Monday.
 
 ## Run it
 
